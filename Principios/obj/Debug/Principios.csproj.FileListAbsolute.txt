@@ -1,0 +1,7 @@
+C:\Users\Orozco\OneDrive\Desktop\Curso Itla\Principios\Principios\bin\Debug\Principios.exe.config
+C:\Users\Orozco\OneDrive\Desktop\Curso Itla\Principios\Principios\bin\Debug\Principios.exe
+C:\Users\Orozco\OneDrive\Desktop\Curso Itla\Principios\Principios\bin\Debug\Principios.pdb
+C:\Users\Orozco\OneDrive\Desktop\Curso Itla\Principios\Principios\obj\Debug\Principios.csproj.AssemblyReference.cache
+C:\Users\Orozco\OneDrive\Desktop\Curso Itla\Principios\Principios\obj\Debug\Principios.csproj.CoreCompileInputs.cache
+C:\Users\Orozco\OneDrive\Desktop\Curso Itla\Principios\Principios\obj\Debug\Principios.exe
+C:\Users\Orozco\OneDrive\Desktop\Curso Itla\Principios\Principios\obj\Debug\Principios.pdb

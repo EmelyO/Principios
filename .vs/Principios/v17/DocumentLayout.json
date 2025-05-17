@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Orozco\\OneDrive\\Desktop\\Curso Itla\\Principios\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{69DF906B-6556-4D61-A0B9-0BA80DDB2E4F}|Principios\\Principios.csproj|c:\\users\\orozco\\onedrive\\desktop\\curso itla\\principios\\principios\\dry\\dry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69DF906B-6556-4D61-A0B9-0BA80DDB2E4F}|Principios\\Principios.csproj|solutionrelative:principios\\dry\\dry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69DF906B-6556-4D61-A0B9-0BA80DDB2E4F}|Principios\\Principios.csproj|c:\\users\\orozco\\onedrive\\desktop\\curso itla\\principios\\principios\\kiss\\kiss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69DF906B-6556-4D61-A0B9-0BA80DDB2E4F}|Principios\\Principios.csproj|solutionrelative:principios\\kiss\\kiss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69DF906B-6556-4D61-A0B9-0BA80DDB2E4F}|Principios\\Principios.csproj|C:\\Users\\Orozco\\OneDrive\\Desktop\\Curso Itla\\Principios\\principios\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69DF906B-6556-4D61-A0B9-0BA80DDB2E4F}|Principios\\Principios.csproj|solutionrelative:principios\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "kiss.cs",
+              "DocumentMoniker": "C:\\Users\\Orozco\\OneDrive\\Desktop\\Curso Itla\\Principios\\Principios\\Kiss\\kiss.cs",
+              "RelativeDocumentMoniker": "Principios\\Kiss\\kiss.cs",
+              "ToolTip": "C:\\Users\\Orozco\\OneDrive\\Desktop\\Curso Itla\\Principios\\Principios\\Kiss\\kiss.cs",
+              "RelativeToolTip": "Principios\\Kiss\\kiss.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACcAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T00:47:12.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dry.cs",
+              "DocumentMoniker": "C:\\Users\\Orozco\\OneDrive\\Desktop\\Curso Itla\\Principios\\Principios\\Dry\\dry.cs",
+              "RelativeDocumentMoniker": "Principios\\Dry\\dry.cs",
+              "ToolTip": "C:\\Users\\Orozco\\OneDrive\\Desktop\\Curso Itla\\Principios\\Principios\\Dry\\dry.cs",
+              "RelativeToolTip": "Principios\\Dry\\dry.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEAAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T00:25:05.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Orozco\\OneDrive\\Desktop\\Curso Itla\\Principios\\Principios\\Program.cs",
+              "RelativeDocumentMoniker": "Principios\\Program.cs",
+              "ToolTip": "C:\\Users\\Orozco\\OneDrive\\Desktop\\Curso Itla\\Principios\\Principios\\Program.cs",
+              "RelativeToolTip": "Principios\\Program.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABIAAABXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T00:44:53.198Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
